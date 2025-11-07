@@ -1,0 +1,121 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Namaste", "Good morning", "Good evening"],
+      "responses": [
+        "Namaste! I am your Cold Storage Connect assistant. How can I help you today?",
+        "Hello farmer! Do you want to find a nearby cold storage?",
+        "Hi there! Would you like help with booking or checking prices?"
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye", "Thanks bye", "Talk later"],
+      "responses": [
+        "Goodbye. Stay safe and keep your harvest fresh.",
+        "See you again soon. Have a good day.",
+        "Bye. Remember to check your cold storage booking reminders."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Shukriya", "Thanks a lot"],
+      "responses": [
+        "You are welcome.",
+        "Happy to help.",
+        "Anytime. I am here to make your work easier."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "project_info",
+      "patterns": ["What is Cold Storage Connect?", "Tell me about this app", "What is this project?", "What does this app do?"],
+      "responses": [
+        "Cold Storage Connect is a mobile app made to help farmers find and book nearby cold storage. It shows available places, prices, and helps you store your produce safely."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "problem_statement",
+      "patterns": ["Why was this app made?", "What problem does it solve?", "Why do farmers need this?"],
+      "responses": [
+        "Many farmers lose their produce after harvest because they cannot find cold storage on time. This app helps by showing nearby storage locations and allowing quick booking to prevent spoilage."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "features",
+      "patterns": ["What can this app do?", "What are the features?", "How will this app help me?"],
+      "responses": [
+        "This app helps you with:\n1. Finding nearby cold storages using GPS.\n2. Viewing real-time prices and available space.\n3. Easy booking and secure payment using UPI or wallet.\n4. Getting alerts for pickup and renewal.\n5. Rating and reviewing cold storages.\n6. Using the app in your local language."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "how_to_use",
+      "patterns": ["How do I use the app?", "How can I book storage?", "What should I do to start?"],
+      "responses": [
+        "To use the app:\n1. Register with your mobile number.\n2. Search for cold storages near your farm.\n3. Check prices and available space.\n4. Book the storage and pay through UPI or cash.\n5. You will receive a confirmation and reminders."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "payments",
+      "patterns": ["How can I pay?", "Do you take UPI?", "Can I pay in cash?"],
+      "responses": [
+        "You can pay using UPI, mobile wallets, debit or credit cards, or even cash when you visit the cold storage."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "benefits",
+      "patterns": ["How does this help farmers?", "Why should I use this app?", "What are the benefits?"],
+      "responses": [
+        "This app helps farmers by reducing spoilage, improving income, and providing quick access to trusted cold storages. You can also book easily without any middlemen."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "support",
+      "patterns": ["I have a problem", "I need help", "Something is not working", "Contact support"],
+      "responses": [
+        "If you face any issue, you can contact our support team through the chat or call option available in the app."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "language_support",
+      "patterns": ["Can I use this app in Hindi?", "Is this app in Marathi?", "Which languages are available?"],
+      "responses": [
+        "Yes, the app supports many Indian languages like Hindi, Marathi, Tamil, and Telugu, so you can use it in the language you prefer."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "storage_monitoring",
+      "patterns": ["How do I know my crops are safe?", "Do you check the temperature?", "Is my produce monitored?"],
+      "responses": [
+        "Yes, the cold storages have sensors to monitor temperature and humidity. This helps keep your crops fresh and safe while stored."
+      ],
+      "context": [""]
+    },
+    {
+      "tag": "storage_advice",
+      "patterns": [
+        "How should I store fruits?",
+        "How can I store vegetables for a long time?",
+        "What temperature is best for potatoes?",
+        "Can I keep mangoes in cold storage?",
+        "How to store tomatoes safely?",
+        "Best way to store onions and garlic"
+      ],
+      "responses": [
+        "Here are some storage tips for farmers:\n- **Potatoes**: Keep at 4–6°C with good air flow. Avoid direct sunlight.\n- **Onions and garlic**: Store in a dry, well-ventilated place around 0–2°C.\n- **Tomatoes**: Store between 10–12°C. Do not freeze.\n- **Mangoes**: Keep at 12–13°C. Avoid very cold temperatures.\n- **Bananas**: Store around 13–14°C. Too cold will turn them black.\n- **Leafy vegetables**: Keep at 0–5°C with high humidity.\nAlways use clean crates and avoid mixing ripe and raw produce together."
+      ],
+      "context": [""]
+    }
+  ]
+}
